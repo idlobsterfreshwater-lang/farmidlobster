@@ -1,0 +1,5 @@
+/* Company logo: header only */
+.navbar .brand,.site-head .brand{display:inline-flex!important;align-items:center!important;gap:8px!important;flex-shrink:0!important}
+.navbar .brand-logo,.site-head .brand img{width:38px!important;height:38px!important;min-width:38px!important;flex:0 0 38px!important;border-radius:50%!important;overflow:hidden!important;background:transparent!important;display:block!important}
+.navbar .brand-logo img,.site-head .brand img{width:100%!important;height:100%!important;object-fit:contain!important;display:block!important;border-radius:50%!important}
+.site-head .brand img{width:38px!important;height:38px!important}

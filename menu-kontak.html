@@ -769,9 +769,9 @@
   .main-section .slide{flex-basis:70vw;height:85vw;max-height:410px}
 }
 </style>
-<link rel="stylesheet" href="company-logo.css"/>
-<link rel="stylesheet" href="navy-labels.css">
-</head>
+<link href="company-logo.css" rel="stylesheet"/>
+<link href="navy-labels.css" rel="stylesheet"/>
+<link href="./responsive-fix.css" rel="stylesheet"/><script defer="" src="./responsive-fix.js"></script></head>
 <body>
 <!-- NAVBAR -->
 <header class="navbar">
@@ -779,7 +779,7 @@
 <span class="brand-logo"><img alt="Logo ID LOBSTER Farm" src="Assets/logiprofiidlobster.jpg"/></span>
 <span>ID LOBSTER Farm</span>
 </a>
-<nav class="nav-tabs" id="navTabs">
+<details class="farm-mobile-menu" open><summary>☰ Menu</summary><nav class="nav-tabs" id="navTabs">
 <a class="nav-tab" href="index.html">Beranda</a>
 <a class="nav-tab" href="menu-budidaya.html">Budidaya</a>
 <a class="nav-tab" href="menu-album.html">Album Real</a>
@@ -791,28 +791,18 @@
 <a class="nav-tab" href="menu-faq.html">FAQ</a>
 <a class="nav-tab" href="menu-maps.html">Maps</a>
 <a class="nav-tab active" href="menu-kontak.html">Kontak</a>
-</nav>
+</nav></details>
 </header>
 <!-- HERO PREMIUM -->
-
 <!-- HERO CAROUSEL -->
-
 <!-- 1. BUDIDAYA -->
-
 <!-- 2. ALBUM REAL -->
-
 <!-- 3. KEMITRAAN -->
-
 <!-- 4. BUY BACK -->
-
 <!-- 5. MENU LOBSTER -->
-
 <!-- 6. SOP KUNJUNGAN -->
-
 <!-- 7. FORM KUNJUNGAN -->
-
 <!-- 8. FAQ -->
-
 <!-- 9. FOOTER + GOOGLE MAPS BARU -->
 <footer id="kontak">
 <div class="footer-inner">
@@ -826,7 +816,6 @@
         Harga &amp; ketersediaan menu/buy-back menyesuaikan stok harian.
       </div>
 </div>
-
 </div>
 </footer>
 <!-- SOCIAL MEDIA -->
@@ -860,8 +849,6 @@
 </div>
 </div>
 <!-- LIGHTBOX -->
-
-
 <script>// FOTO CAROUSEL
   // =====================================================
 

@@ -1,22 +1,27 @@
-/* Responsive layout and list alignment */
-:where(.b2b-scope,.budidaya-scope,.mitra-scope,.sop-scope,.faq-scope,.menu-scope,.album-scope,.maps-scope) ol,
-:where(.b2b-scope,.budidaya-scope,.mitra-scope,.sop-scope,.faq-scope,.menu-scope,.album-scope,.maps-scope) ul {padding-inline-start:1.8em; margin-inline-start:0; list-style-position:outside;}
-:where(.b2b-scope,.budidaya-scope,.mitra-scope,.sop-scope,.faq-scope,.menu-scope,.album-scope,.maps-scope) li {padding-inline-start:.2em;}
-.farm-mobile-menu{display:none}
+/* Desktop navigation stays visible; mobile disclosure only below 901px. */
+.navbar .farm-mobile-menu{display:block;min-width:0;flex:1;}
+.farm-mobile-menu>.farm-menu-button{display:none;}
+.navbar .farm-mobile-menu>.nav-tabs{display:flex;position:static;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;min-width:0;max-width:100%;gap:4px;}
+.navbar .nav-tab{flex-shrink:0;white-space:nowrap;}
+/* Only the QC list: align markers with the heading and table. */
+.b2b-scope #b2b-qc>ol{list-style-position:inside;padding-left:0;margin-left:0;}
+/* Buy-back palette, including previously hard-coded teal accents. */
+.b2b-scope{color:#0F2A44;border-color:#0F2A44;background:#f7f9fc;}
+.b2b-scope h2,.b2b-scope h3,.b2b-scope .b2b-nav a,.b2b-scope .b2b-actions a{color:#0F2A44!important;}
+.b2b-scope .b2b-nav a,.b2b-scope .b2b-actions a{background:#e8eef5!important;border-color:#0F2A44!important;}
+.b2b-scope .b2b-card,.b2b-scope .b2b-table,.b2b-scope .b2b-table td{border-color:#0F2A44!important;}
+.b2b-scope .b2b-table th{background:#0F2A44!important;color:#fff!important;}
 @media(max-width:900px){
-.navbar,.site-head .head-inner{position:relative;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;height:auto;min-height:56px;gap:8px;padding:8px 12px;}
-.navbar{position:sticky;top:0;z-index:1000;}
-.farm-mobile-menu{display:block;position:relative;margin-left:auto;color:#123b63;}
-.farm-mobile-menu>summary{display:block;cursor:pointer;list-style:none;background:#123b63;color:white;border-radius:8px;padding:9px 14px;font:600 14px system-ui;}
-.farm-mobile-menu>summary::-webkit-details-marker{display:none}
-.farm-mobile-menu>nav{position:absolute;right:0;top:calc(100% + 8px);width:min(290px,calc(100vw - 24px));max-height:65vh;overflow:auto;background:white;border:1px solid #cbd5e1;border-radius:10px;padding:8px;box-shadow:0 8px 24px #001a3333;z-index:1100;display:flex;flex-direction:column;align-items:stretch;gap:3px;}
-.farm-mobile-menu>nav a{display:block;white-space:normal;padding:10px 12px;color:#123b63;background:transparent;border-radius:6px;text-decoration:none;}
-.farm-mobile-menu>nav a.active,.farm-mobile-menu>nav a:hover{background:#e4edf7;color:#123b63;}
-.resource-nav-wrap .farm-mobile-menu{margin:8px 12px;}
-.resource-nav-wrap .farm-mobile-menu>nav{left:0;right:auto;}
-.site-head{position:relative;z-index:100;}
-.farm-hero{width:100%;margin:0;}
-.farm-hero-video{width:100%;height:clamp(240px,65vw,420px);object-fit:cover;}
-.main-section{width:100%;margin:0;}
-.main-section .carousel-viewport{width:100%;}
+ .navbar{height:auto!important;min-height:56px;padding:8px 12px!important;gap:8px!important;flex-wrap:nowrap!important;overflow:visible!important;}
+ .farm-mobile-menu{position:relative;min-width:0;}
+ .navbar .farm-mobile-menu{flex:0 0 auto;margin-left:auto;}
+ .farm-mobile-menu>.farm-menu-button{display:block;background:#0F2A44;color:#fff;border:0;border-radius:8px;padding:10px 14px;font:600 14px system-ui;cursor:pointer;}
+ .farm-mobile-menu>:is(.nav-tabs,.main-nav,.resource-nav){display:none!important;position:absolute!important;right:0;top:calc(100% + 8px);width:min(320px,calc(100vw - 24px))!important;max-height:65vh;overflow:auto!important;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:4px;background:#fff!important;border:1px solid #cbd5e1;border-radius:10px;padding:8px!important;box-shadow:0 8px 24px #001a3333;z-index:1100;}
+ .farm-mobile-menu.is-open>:is(.nav-tabs,.main-nav,.resource-nav){display:flex!important;}
+ .farm-mobile-menu>:is(.nav-tabs,.main-nav,.resource-nav)>a{display:block;padding:10px 12px;white-space:normal;}
+ .site-head .head-inner{flex-wrap:nowrap;}
+ .resource-nav-wrap .farm-mobile-menu{display:inline-block;}
+ .farm-hero,.farm-hero+.main-section{background:#0F2A44!important;margin:0!important;width:100%;}
+ .farm-hero+.main-section{min-height:calc(100vh - 56px);min-height:calc(100dvh - 56px);justify-content:flex-start;}
+ body:has(.farm-hero){background:#0F2A44!important;}
 }

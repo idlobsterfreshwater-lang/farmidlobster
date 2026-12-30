@@ -769,7 +769,6 @@
   .main-section .slide{flex-basis:70vw;height:85vw;max-height:410px}
 }
 </style>
-
 <style>
 .brand-logo{background:transparent!important;border-radius:50%!important;overflow:hidden;width:38px!important;height:38px!important}
 .brand-logo img{width:100%;height:100%;object-fit:contain;display:block}
@@ -779,9 +778,9 @@
 .carousel-track .slide img{width:100%;height:100%;object-fit:contain!important;display:block}
 .carousel-track .slide.center{outline:2px solid #6bc5e8;outline-offset:-2px}
 @media(max-width:700px){.carousel-track{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px!important}.carousel-track .slide:first-child,.carousel-track .slide:last-child{display:none}.carousel-track .slide,.carousel-track .slide.center{height:clamp(100px,29vw,200px)}}
-</style><link rel="stylesheet" href="company-logo.css"/>
-<link rel="stylesheet" href="navy-labels.css">
-</head>
+</style><link href="company-logo.css" rel="stylesheet"/>
+<link href="navy-labels.css" rel="stylesheet"/>
+<link href="./responsive-fix.css" rel="stylesheet"/><script defer="" src="./responsive-fix.js"></script></head>
 <body>
 <!-- NAVBAR -->
 <header class="navbar">
@@ -789,7 +788,7 @@
 <span class="brand-logo"><img alt="Logo ID LOBSTER Farm" src="Assets/logiprofiidlobster.jpg"/></span>
 <span>ID LOBSTER Farm</span>
 </a>
-<nav class="nav-tabs" id="navTabs">
+<div class="farm-mobile-menu"><button type="button" class="farm-menu-button" aria-expanded="false">☰ Menu</button><nav class="nav-tabs" id="navTabs">
 <a class="nav-tab active" href="index.html">Beranda</a>
 <a class="nav-tab" href="menu-budidaya.html">Budidaya</a>
 <a class="nav-tab" href="menu-album.html">Album Real</a>
@@ -801,16 +800,16 @@
 <a class="nav-tab" href="menu-faq.html">FAQ</a>
 <a class="nav-tab" href="menu-maps.html">Maps</a>
 <a class="nav-tab" href="menu-kontak.html">Kontak</a>
-</nav>
+</nav></div>
 </header>
 <!-- HERO PREMIUM -->
 <section aria-label="Selamat datang di ID LOBSTER Farm" class="farm-hero">
-<video class="farm-hero-art farm-hero-video" autoplay muted loop playsinline preload="auto" poster="./Assets/wallpaperselamatdatang.png" aria-hidden="true">
-<source src="./Assets/animasi-lobster.mp4" type="video/mp4" />
+<video aria-hidden="true" autoplay="" class="farm-hero-art farm-hero-video" loop="" muted="" playsinline="" poster="./Assets/wallpaperselamatdatang.png" preload="auto">
+<source src="./Assets/animasi-lobster.mp4" type="video/mp4"/>
 </video>
 <div class="farm-hero-caption">
-<h1>Selamat Datang di<br><span>Farm ID Lobster</span></h1>
-<p>Bersama Membangun Usaha Lobster Air Tawar<br class="farm-caption-break"> yang Produktif dan Berkelanjutan</p>
+<h1>Selamat Datang di<br/><span>Farm ID Lobster</span></h1>
+<p>Bersama Membangun Usaha Lobster Air Tawar<br class="farm-caption-break"/> yang Produktif dan Berkelanjutan</p>
 </div>
 <style>
 .farm-hero-video{width:100%;height:clamp(260px,32vw,560px);object-fit:cover;display:block}
@@ -835,23 +834,14 @@
 </div>
 </main>
 <!-- 1. BUDIDAYA -->
-
 <!-- 2. ALBUM REAL -->
-
 <!-- 3. KEMITRAAN -->
-
 <!-- 4. BUY BACK -->
-
 <!-- 5. MENU LOBSTER -->
-
 <!-- 6. SOP KUNJUNGAN -->
-
 <!-- 7. FORM KUNJUNGAN -->
-
 <!-- 8. FAQ -->
-
 <!-- 9. FOOTER + GOOGLE MAPS BARU -->
-
 <!-- SOCIAL MEDIA -->
 <div aria-label="Tautan media sosial" class="floating-socials">
 <a class="float-btn float-wa" href="https://wa.me/6282228882257?text=Halo%20ID%20LOBSTER%20Farm%2C%20saya%20ingin%20bertanya%20tentang%20budidaya%20%2F%20kemitraan." rel="noopener noreferrer" target="_blank" title="WhatsApp">
@@ -883,8 +873,6 @@
 </div>
 </div>
 <!-- LIGHTBOX -->
-
-
 <script>// FOTO CAROUSEL
   // =====================================================
 

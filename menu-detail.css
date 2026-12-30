@@ -1,12 +1,12 @@
 /* ID LOBSTER — page enhancements */
-.menu-scope{max-width:1180px;margin:24px auto;padding:clamp(16px,3vw,36px);color:#173b38;background:#f8fffd;border:1px solid #cce5df;border-radius:20px;scroll-margin-top:90px}
+.menu-scope{max-width:1180px;margin:24px auto;padding:clamp(16px,3vw,36px);color:#142f4b;background:#f5f8fc;border:1px solid #cbd8e7;border-radius:20px;scroll-margin-top:90px}
 .menu-scope *{box-sizing:border-box}
-.menu-scope h2,.menu-scope h3{color:#0f766e;line-height:1.25}
+.menu-scope h2,.menu-scope h3{color:#123b63;line-height:1.25}
 .menu-scope p,.menu-scope li{line-height:1.65}
 .menu-nav,.menu-actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
-.menu-nav a,.menu-actions a{padding:9px 14px;border-radius:24px;background:#e1f3ee;color:#115e59;text-decoration:none;font-weight:600}
+.menu-nav a,.menu-actions a{padding:9px 14px;border-radius:24px;background:#e4edf7;color:#102f50;text-decoration:none;font-weight:600}
 .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px}
-.menu-card{background:white;border:1px solid #d4e8e3;border-radius:14px;padding:18px;box-shadow:0 4px 15px #0f766e0d}
-.menu-table{overflow-x:auto} .menu-table table{border-collapse:collapse;width:100%;background:white} .menu-table th,.menu-table td{padding:12px;text-align:left;border-bottom:1px solid #d4e8e3} .menu-table th{background:#0f766e;color:white}
-.menu-scope [hidden]{display:none!important} .menu-scope input{max-width:100%;padding:12px;border:1px solid #91bdb5;border-radius:10px}
-.menu-scope details{background:white;padding:12px;border:1px solid #d4e8e3;border-radius:10px;margin:8px 0} .menu-scope summary{cursor:pointer;font-weight:600}
+.menu-card{background:white;border:1px solid #d5e2ef;border-radius:14px;padding:18px;box-shadow:0 4px 15px #0f766e0d}
+.menu-table{overflow-x:auto} .menu-table table{border-collapse:collapse;width:100%;background:white} .menu-table th,.menu-table td{padding:12px;text-align:left;border-bottom:1px solid #d5e2ef} .menu-table th{background:#123b63;color:white}
+.menu-scope [hidden]{display:none!important} .menu-scope input{max-width:100%;padding:12px;border:1px solid #9aafc6;border-radius:10px}
+.menu-scope details{background:white;padding:12px;border:1px solid #d5e2ef;border-radius:10px;margin:8px 0} .menu-scope summary{cursor:pointer;font-weight:600}

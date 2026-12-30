@@ -1,14 +1,14 @@
 /* ID LOBSTER — page enhancements */
-.faq-scope{max-width:1180px;margin:24px auto;padding:clamp(16px,3vw,36px);color:#173b38;background:#f8fffd;border:1px solid #cce5df;border-radius:20px;scroll-margin-top:90px}
+.faq-scope{max-width:1180px;margin:24px auto;padding:clamp(16px,3vw,36px);color:#142f4b;background:#f5f8fc;border:1px solid #cbd8e7;border-radius:20px;scroll-margin-top:90px}
 .faq-scope *{box-sizing:border-box}
-.faq-scope h2,.faq-scope h3{color:#0f766e;line-height:1.25}
+.faq-scope h2,.faq-scope h3{color:#123b63;line-height:1.25}
 .faq-scope p,.faq-scope li{line-height:1.65}
 .faq-nav,.faq-actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
-.faq-nav a,.faq-actions a{padding:9px 14px;border-radius:24px;background:#e1f3ee;color:#115e59;text-decoration:none;font-weight:600}
+.faq-nav a,.faq-actions a{padding:9px 14px;border-radius:24px;background:#e4edf7;color:#102f50;text-decoration:none;font-weight:600}
 .faq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px}
-.faq-card{background:white;border:1px solid #d4e8e3;border-radius:14px;padding:18px;box-shadow:0 4px 15px #0f766e0d}
-.faq-table{overflow-x:auto} .faq-table table{border-collapse:collapse;width:100%;background:white} .faq-table th,.faq-table td{padding:12px;text-align:left;border-bottom:1px solid #d4e8e3} .faq-table th{background:#0f766e;color:white}
-.faq-scope [hidden]{display:none!important} .faq-scope input{max-width:100%;padding:12px;border:1px solid #91bdb5;border-radius:10px}
-.faq-scope details{background:white;padding:12px;border:1px solid #d4e8e3;border-radius:10px;margin:8px 0} .faq-scope summary{cursor:pointer;font-weight:600}
+.faq-card{background:white;border:1px solid #d5e2ef;border-radius:14px;padding:18px;box-shadow:0 4px 15px #0f766e0d}
+.faq-table{overflow-x:auto} .faq-table table{border-collapse:collapse;width:100%;background:white} .faq-table th,.faq-table td{padding:12px;text-align:left;border-bottom:1px solid #d5e2ef} .faq-table th{background:#123b63;color:white}
+.faq-scope [hidden]{display:none!important} .faq-scope input{max-width:100%;padding:12px;border:1px solid #9aafc6;border-radius:10px}
+.faq-scope details{background:white;padding:12px;border:1px solid #d5e2ef;border-radius:10px;margin:8px 0} .faq-scope summary{cursor:pointer;font-weight:600}
 
-.faq-nav button{border:1px solid #99c9be;background:white;color:#115e59;padding:9px 14px;border-radius:20px;cursor:pointer}.faq-nav button[aria-pressed="true"]{background:#0f766e;color:white}
+.faq-nav button{border:1px solid #9bb4d0;background:white;color:#102f50;padding:9px 14px;border-radius:20px;cursor:pointer}.faq-nav button[aria-pressed="true"]{background:#123b63;color:white}

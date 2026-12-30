@@ -6,7 +6,7 @@
 .album-nav,.album-actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
 .album-nav a,.album-actions a{padding:9px 14px;border-radius:24px;background:#e4edf7;color:#102f50;text-decoration:none;font-weight:600}
 .album-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px}
-.album-card{background:white;border:1px solid #d5e2ef;border-radius:14px;padding:18px;box-shadow:0 4px 15px #0f766e0d}
+.album-card{background:white;border:1px solid #d5e2ef;border-radius:14px;padding:18px;box-shadow:0 4px 15px #123b630d}
 .album-table{overflow-x:auto} .album-table table{border-collapse:collapse;width:100%;background:white} .album-table th,.album-table td{padding:12px;text-align:left;border-bottom:1px solid #d5e2ef} .album-table th{background:#123b63;color:white}
 .album-scope [hidden]{display:none!important} .album-scope input{max-width:100%;padding:12px;border:1px solid #9aafc6;border-radius:10px}
 .album-scope details{background:white;padding:12px;border:1px solid #d5e2ef;border-radius:10px;margin:8px 0} .album-scope summary{cursor:pointer;font-weight:600}

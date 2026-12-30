@@ -1,0 +1,4 @@
+/* Consistent navy typography for all detail sections */
+:is(.budidaya-scope,.mitra-scope,.b2b-scope,.sop-scope,.faq-scope,.menu-scope,.album-scope,.maps-scope) :is(h1,h2,h3,h4,h5,h6,p,li,summary,label,small,strong,td) { color:#123b63 !important; }
+:is(.budidaya-scope,.mitra-scope,.b2b-scope,.sop-scope,.faq-scope,.menu-scope,.album-scope,.maps-scope) :is(nav a, .badge, .tag, .chip) {color:#123b63 !important;background-color:#e4edf7 !important;border-color:#cbd8e7 !important;}
+:is(.budidaya-scope,.mitra-scope,.b2b-scope,.sop-scope,.faq-scope,.menu-scope,.album-scope,.maps-scope) th {background-color:#123b63 !important;color:white !important;}

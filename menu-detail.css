@@ -6,7 +6,7 @@
 .menu-nav,.menu-actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
 .menu-nav a,.menu-actions a{padding:9px 14px;border-radius:24px;background:#e4edf7;color:#102f50;text-decoration:none;font-weight:600}
 .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px}
-.menu-card{background:white;border:1px solid #d5e2ef;border-radius:14px;padding:18px;box-shadow:0 4px 15px #0f766e0d}
+.menu-card{background:white;border:1px solid #d5e2ef;border-radius:14px;padding:18px;box-shadow:0 4px 15px #123b630d}
 .menu-table{overflow-x:auto} .menu-table table{border-collapse:collapse;width:100%;background:white} .menu-table th,.menu-table td{padding:12px;text-align:left;border-bottom:1px solid #d5e2ef} .menu-table th{background:#123b63;color:white}
 .menu-scope [hidden]{display:none!important} .menu-scope input{max-width:100%;padding:12px;border:1px solid #9aafc6;border-radius:10px}
 .menu-scope details{background:white;padding:12px;border:1px solid #d5e2ef;border-radius:10px;margin:8px 0} .menu-scope summary{cursor:pointer;font-weight:600}

@@ -1,0 +1,12 @@
+/* ID LOBSTER — page enhancements */
+.maps-scope{max-width:1180px;margin:24px auto;padding:clamp(16px,3vw,36px);color:#173b38;background:#f8fffd;border:1px solid #cce5df;border-radius:20px;scroll-margin-top:90px}
+.maps-scope *{box-sizing:border-box}
+.maps-scope h2,.maps-scope h3{color:#0f766e;line-height:1.25}
+.maps-scope p,.maps-scope li{line-height:1.65}
+.maps-nav,.maps-actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.maps-nav a,.maps-actions a{padding:9px 14px;border-radius:24px;background:#e1f3ee;color:#115e59;text-decoration:none;font-weight:600}
+.maps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px}
+.maps-card{background:white;border:1px solid #d4e8e3;border-radius:14px;padding:18px;box-shadow:0 4px 15px #0f766e0d}
+.maps-table{overflow-x:auto} .maps-table table{border-collapse:collapse;width:100%;background:white} .maps-table th,.maps-table td{padding:12px;text-align:left;border-bottom:1px solid #d4e8e3} .maps-table th{background:#0f766e;color:white}
+.maps-scope [hidden]{display:none!important} .maps-scope input{max-width:100%;padding:12px;border:1px solid #91bdb5;border-radius:10px}
+.maps-scope details{background:white;padding:12px;border:1px solid #d4e8e3;border-radius:10px;margin:8px 0} .maps-scope summary{cursor:pointer;font-weight:600}

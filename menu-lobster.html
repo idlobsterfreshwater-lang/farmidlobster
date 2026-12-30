@@ -769,8 +769,8 @@
   .main-section .slide{flex-basis:70vw;height:85vw;max-height:410px}
 }
 </style>
-<link rel="stylesheet" href="company-logo.css"/>
-</head>
+<link href="company-logo.css" rel="stylesheet"/>
+<link href="menu-detail.css" rel="stylesheet"/></head>
 <body>
 <!-- NAVBAR -->
 <header class="navbar">
@@ -793,17 +793,11 @@
 </nav>
 </header>
 <!-- HERO PREMIUM -->
-
 <!-- HERO CAROUSEL -->
-
 <!-- 1. BUDIDAYA -->
-
 <!-- 2. ALBUM REAL -->
-
 <!-- 3. KEMITRAAN -->
-
 <!-- 4. BUY BACK -->
-
 <!-- 5. MENU LOBSTER -->
 <section class="section" id="menu-makanan">
 <span class="eyebrow">Kuliner &amp; Katering</span>
@@ -819,15 +813,11 @@
 <button class="filter-btn" data-cat="paket" type="button">Paket B2B / Group</button>
 </div>
 <div class="grid-3" id="menuGrid"></div>
-</section>
+</section><div class="menu-scope"><h2>Pilihan Menu &amp; Pre-Order</h2><p>PO satuan H-1, platter H-2. Event/B2B wajib konfirmasi jadwal dan MOQ.</p><p>Filter menu tersedia pada daftar di atas.</p><div class="menu-actions"><a href="menu-buyback.html">Buy-Back B2B</a><a href="menu-kunjungan.html">Form Kunjungan</a></div><p>Suplai rutin restoran, hotel dan katering mengikuti grade dan jadwal yang disepakati.</p></div>
 <!-- 6. SOP KUNJUNGAN -->
-
 <!-- 7. FORM KUNJUNGAN -->
-
 <!-- 8. FAQ -->
-
 <!-- 9. FOOTER + GOOGLE MAPS BARU -->
-
 <!-- SOCIAL MEDIA -->
 <div aria-label="Tautan media sosial" class="floating-socials">
 <a class="float-btn float-wa" href="https://wa.me/6282228882257?text=Halo%20ID%20LOBSTER%20Farm%2C%20saya%20ingin%20bertanya%20tentang%20budidaya%20%2F%20kemitraan." rel="noopener noreferrer" target="_blank" title="WhatsApp">
@@ -859,8 +849,6 @@
 </div>
 </div>
 <!-- LIGHTBOX -->
-
-
 <script>// FOTO CAROUSEL
   // =====================================================
 
@@ -935,58 +923,7 @@
   // MENU MAKANAN LOBSTER
   // =====================================================
 
-  const MENU_ITEMS=[
-
-    {
-      name:"Lobster Bakar Mentega Bawang",
-      cat:"bakar",
-      desc:"Dipanggang dengan mentega, bawang putih, dan perasan jeruk nipis.",
-      price:"Rp 165.000",
-      img:"./Assets/Ilustrasi/bakar.svg"
-    },
-
-    {
-      name:"Lobster Saus Padang Spesial",
-      cat:"saus",
-      desc:"Saus rempah gurih-pedas dengan jagung manis dan daun jeruk.",
-      price:"Rp 175.000",
-      img:"./Assets/Ilustrasi/padang.svg"
-    },
-
-    {
-      name:"Lobster Telur Asin (Salted Egg)",
-      cat:"saus",
-      desc:"Balutan saus kuning telur asin creamy dengan aroma kari.",
-      price:"Rp 180.000",
-      img:"./Assets/Ilustrasi/telur-asin.svg"
-    },
-
-    {
-      name:"Lobster Grill Jimbaran",
-      cat:"bakar",
-      desc:"Bumbu jimbaran aromatik untuk acara keluarga & gathering.",
-      price:"Rp 170.000",
-      img:"./Assets/Ilustrasi/jimbaran.svg"
-    },
-
-    {
-      name:"Paket Feast B2B (2 kg)",
-      cat:"paket",
-      desc:"Pilihan porsi rombongan kantor, event, atau pesanan khusus.",
-      price:"Hubungi Admin",
-      img:"./Assets/Ilustrasi/feast.svg"
-    },
-
-    {
-      name:"Lobster Garlic Butter Rice Bowl",
-      cat:"paket",
-      desc:"Menu praktis untuk katering dan meeting partner.",
-      price:"Rp 95.000",
-      img:"./Assets/Ilustrasi/rice-bowl.svg"
-    }
-
-  ];
-
+  const MENU_ITEMS=[{"name": "Lobster Bakar Madu Rempah", "cat": "bakar", "desc": "Best Seller · 2–3 ekor / ±220–280 gr · PO H-1", "price": "Harga: hubungi admin", "img": "./Assets/Ilustrasi/bakar.svg"}, {"name": "Lobster Panggang Garlic Butter", "cat": "bakar", "desc": "Signature · 2–3 ekor / ±220–280 gr · PO akhir pekan", "price": "Harga: hubungi admin", "img": "./Assets/Ilustrasi/bakar.svg"}, {"name": "Lobster Saus Padang Pedas", "cat": "saus", "desc": "Favorit Pedas · 3–4 ekor / ±300–380 gr · PO H-1", "price": "Harga: hubungi admin", "img": "./Assets/Ilustrasi/padang.svg"}, {"name": "Lobster Lada Hitam / Tumis Bawang", "cat": "saus", "desc": "Chef Pick · 3–4 ekor / ±300–380 gr · PO H-1", "price": "Harga: hubungi admin", "img": "./Assets/Ilustrasi/telur-asin.svg"}, {"name": "Paket Platter Keluarga", "cat": "paket", "desc": "Hemat Group · 4–6 pax / ±800 gr–1,1 kg · PO H-2", "price": "Harga: hubungi admin", "img": "./Assets/Ilustrasi/feast.svg"}, {"name": "Paket Event / Katering B2B", "cat": "paket", "desc": "Custom PO · 10–25+ pax · jadwal/MOQ", "price": "Harga: hubungi admin", "img": "./Assets/Ilustrasi/rice-bowl.svg"}];
   const menuGrid=document.getElementById("menuGrid");
 
   function renderMenu(cat="all") {
@@ -1016,7 +953,7 @@
 
             <span>${m.price}</span>
 
-            <a href="#form-kunjungan"
+            <a href="https://wa.me/6282228882257?text=${encodeURIComponent("Halo ID LOBSTER Farm, saya ingin PO " + m.name)}" target="_blank" rel="noopener noreferrer"
                style="color:var(--accent);text-decoration:none;">
               Pesan / Tanya →
             </a>
